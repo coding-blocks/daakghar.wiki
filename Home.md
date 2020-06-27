@@ -1,1 +1,1 @@
-Welcome to the daakghar wiki!
+DaakGhar is a service to send communication to Coding Blocks users. Communication can be SMSs, Emails (and possibly in future, Push Notifications). 
